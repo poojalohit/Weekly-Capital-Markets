@@ -1,102 +1,102 @@
 import { WeeklyDashboard } from '../types/marketData';
 
 export const sampleDashboardData: WeeklyDashboard = {
-  date: '2026-12-03',
+  date: '2026-12-09',
   marketData: [
   {
     variable: "S&P 500 Index",
-    latestLevel: 7401.259765625,
-    weeklyChange: 1.2,
-    ytdChange: 7.323113959004496
+    latestLevel: 7258.06982421875,
+    weeklyChange: 0.4919292238477066,
+    ytdChange: 5.2467660282507875
   },
   {
     variable: "Nasdaq Composite Index",
-    latestLevel: 24689.009765625,
-    weeklyChange: 1.8,
-    ytdChange: 5.42262840070392
+    latestLevel: 24063.3828125,
+    weeklyChange: 0.9961527779644972,
+    ytdChange: 2.751187203876647
   },
   {
     variable: "VIX Index",
-    latestLevel: 20.25,
-    weeklyChange: -5.2,
-    ytdChange: 41.31193376003105
+    latestLevel: 20.729999542236328,
+    weeklyChange: -10.877044977428751,
+    ytdChange: 44.66154677323328
   },
   {
     variable: "U.S. 10-Year Treasury Yield",
-    latestLevel: 5.06,
+    latestLevel: 5.01,
     weeklyChange: 0.1,
-    ytdChange: 21.052631578947366
+    ytdChange: 19.856459330143544
   },
   {
     variable: "3-Month SOFR Rate",
-    latestLevel: 4.02,
+    latestLevel: 3.91,
     weeklyChange: 0,
-    ytdChange: 3.875968992248048
+    ytdChange: 1.0335917312661507
   },
   {
     variable: "Gold (USD/oz)",
-    latestLevel: 3758.699951171875,
-    weeklyChange: 0.8,
-    ytdChange: -14.308184152048359
+    latestLevel: 3858.5,
+    weeklyChange: 1.9472614199181928,
+    ytdChange: -12.03291676787476
   },
   {
     variable: "Crude Oil (WTI)",
-    latestLevel: 85.6500015258789,
-    weeklyChange: -1.5,
-    ytdChange: 47.799828124686286
+    latestLevel: 82.31999969482422,
+    weeklyChange: 0.894721644440837,
+    ytdChange: 42.053491994895744
   },
   {
     variable: "USD/JPY",
-    latestLevel: 160.3679962158203,
-    weeklyChange: 0.3,
-    ytdChange: 2.5285634653382085
+    latestLevel: 161.08200073242188,
+    weeklyChange: 0.21276298841009858,
+    ytdChange: 2.9850501654426504
   },
   {
     variable: "EUR/USD",
-    latestLevel: 1.0837758779525757,
-    weeklyChange: -0.2,
-    ytdChange: -7.74249485734361
+    latestLevel: 1.0893245935440063,
+    weeklyChange: 0.6623084859603555,
+    ytdChange: -7.270154895156379
   },
   {
     variable: "BBB U.S. Corporate OAS",
     latestLevel: 120,
-    weeklyChange: -2,
+    weeklyChange: 1.6949152542372898,
     ytdChange: 18.811881188118807
   },
   {
     variable: "U.S. High Yield OAS",
-    latestLevel: 351,
-    weeklyChange: -5,
-    ytdChange: 24.91103202846974
+    latestLevel: 360,
+    weeklyChange: 1.4084507042253596,
+    ytdChange: 28.11387900355872
   },
   {
     variable: "Bitcoin (USD)",
-    latestLevel: 52748.12109375,
-    weeklyChange: 2.5,
-    ytdChange: -39.72251460343733
+    latestLevel: 50428.75,
+    weeklyChange: 6.382061755646491,
+    ytdChange: -42.37295701415839
   }
 ],
   interpretation: `**This Week's Theme: "Stocks Up, But Investors Are Playing It Safe"**
 
-The stock market had a good week—the S&P 500 (a basket of 500 large U.S. companies) rose +1.20%, and tech stocks (Nasdaq) gained +1.80%. Investors also bought gold (+0.80%), which is usually what people buy when they're nervous.
+The stock market had a good week—the S&P 500 (a basket of 500 large U.S. companies) rose +0.49%, and tech stocks (Nasdaq) gained +1.00%. Investors also bought gold (+1.95%), which is usually what people buy when they're nervous.
 
 **What's driving the moves?**
 
-• The VIX (often called the "fear index"—measures how volatile investors expect the market to be) is at 20.25
-• Oil -1.50% this week
-• Bitcoin gained +2.50%
+• The VIX (often called the "fear index"—measures how volatile investors expect the market to be) is at 20.73
+• Oil prices rose +0.89% on supply concerns
+• Bitcoin gained +6.38%
 
 **The bottom line:** Markets reflect the current mood—optimistic but hedged.`,
   usNarrative: `**1. What Happened This Week: "A Good Week for Stocks, But Investors Bought Insurance"**
 
 In simple terms: U.S. stocks went up this week. Here's what moved and why:
 
-• **S&P 500 rose +1.20% to 7,401** → The broad market reflects current economic conditions and Fed policy expectations
-• **Nasdaq gained +1.80%** → Tech stocks performance
-• **Bitcoin gained +2.50%** — down -39.72% year-to-date → When risky assets like Bitcoin rise, risk appetite is higher
-• **Gold rose +0.80%** —  → Investors are maintaining "safe haven" allocations
-• **Oil fell -1.50%** → Energy markets shifted
-• **The "fear index" (VIX) at 20.25** → Still in nervous territory (above 15 = cautious) 
+• **S&P 500 rose +0.49% to 7,258** → The broad market reflects current economic conditions and Fed policy expectations
+• **Nasdaq gained +1.00%** → Tech stocks performance
+• **Bitcoin gained +6.38%** — down -42.37% year-to-date → When risky assets like Bitcoin rise, risk appetite is higher
+• **Gold rose +1.95%** —  → Investors are maintaining "safe haven" allocations
+• **Oil rose +0.89%** → Geopolitical concerns continue to support energy prices
+• **The "fear index" (VIX) at 20.73** → Still in nervous territory (above 15 = cautious) 
 
 **2. What Caused These Moves**
 
@@ -108,7 +108,7 @@ In simple terms: U.S. stocks went up this week. Here's what moved and why:
 • **Geopolitical Tensions**
   - What happened: Conflicts in the Red Sea region are disrupting shipping and creating oil supply concerns
   - Why it matters: Could raise gas prices and contribute to inflation
-  - Market reaction: Oil and gold both moved; investors monitoring escalation
+  - Market reaction: Oil and gold both rose; investors monitoring escalation
 
 **3. How Are Investors Feeling?**
 
@@ -144,9 +144,9 @@ The mood is **"Cautiously optimistic"**—the VIX in the nervous zone suggests w
 
 What happened: Conflicts in the Red Sea region (near important shipping routes) continued this week, with attacks on commercial ships disrupting global trade.
 
-Why Americans should care: Oil prices fell -1.50% this week. When oil costs more, gas prices eventually follow. It also adds to inflation worries—the Federal Reserve is watching prices closely to decide when to cut interest rates.
+Why Americans should care: Oil prices rose +0.89% this week. When oil costs more, gas prices eventually follow. It also adds to inflation worries—the Federal Reserve is watching prices closely to decide when to cut interest rates.
 
-Market reaction: Oil prices fell -1.50% this week, gold jumped (investors buying "safety"), and the stock market's "fear gauge" stayed elevated.
+Market reaction: Oil prices rose +0.89% this week, gold jumped (investors buying "safety"), and the stock market's "fear gauge" stayed elevated.
 
 **Europe's Central Bank Keeping Rates High**
 
@@ -166,21 +166,21 @@ Why Americans should care: China is the world's second-largest economy. When the
         category: "Equity & Volatility Data - Yahoo Finance",
         sources: [
             "VIX Index (^VIX) - https://finance.yahoo.com/quote/^VIX",
-            "S&P 500 Index (^GSPC) - https://finance.yahoo.com/quote/^GSPC",
-            "Nasdaq Composite Index (^IXIC) - https://finance.yahoo.com/quote/^IXIC",
-            "USD/JPY (USDJPY=X) - https://finance.yahoo.com/quote/USDJPY=X",
             "Gold (USD/oz) (GC=F) - https://finance.yahoo.com/quote/GC=F",
+            "Crude Oil (WTI) (CL=F) - https://finance.yahoo.com/quote/CL=F",
+            "S&P 500 Index (^GSPC) - https://finance.yahoo.com/quote/^GSPC",
             "EUR/USD (EURUSD=X) - https://finance.yahoo.com/quote/EURUSD=X",
+            "USD/JPY (USDJPY=X) - https://finance.yahoo.com/quote/USDJPY=X",
             "Bitcoin (USD) (BTC-USD) - https://finance.yahoo.com/quote/BTC-USD",
-            "Crude Oil (WTI) (CL=F) - https://finance.yahoo.com/quote/CL=F"
+            "Nasdaq Composite Index (^IXIC) - https://finance.yahoo.com/quote/^IXIC"
         ]
     },
     {
         category: "Interest Rates & Credit Spreads - FRED (Federal Reserve Economic Data)",
         sources: [
             "U.S. 10-Year Treasury Yield (DGS10) - https://fred.stlouisfed.org/series/DGS10",
-            "3-Month SOFR Rate (SOFR) - https://fred.stlouisfed.org/series/SOFR",
             "U.S. High Yield OAS (BAMLH0A0HYM2) - https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+            "3-Month SOFR Rate (SOFR) - https://fred.stlouisfed.org/series/SOFR",
             "BBB U.S. Corporate OAS (BAMLC0A4CBBB) - https://fred.stlouisfed.org/series/BAMLC0A4CBBB"
         ]
     },
