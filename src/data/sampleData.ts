@@ -1,102 +1,102 @@
 import { WeeklyDashboard } from '../types/marketData';
 
 export const sampleDashboardData: WeeklyDashboard = {
-  date: '2026-12-23',
+  date: '2026-12-30',
   marketData: [
   {
     variable: "S&P 500 Index",
-    latestLevel: 7326.56982421875,
-    weeklyChange: -0.3073865795677121,
-    ytdChange: 6.240060891422098
+    latestLevel: 7312.5400390625,
+    weeklyChange: -1.434568042452931,
+    ytdChange: 6.036619818033773
   },
   {
     variable: "Nasdaq Composite Index",
-    latestLevel: 24809.763671875,
-    weeklyChange: -0.8294891804078852,
-    ytdChange: 5.938250303217471
+    latestLevel: 24631.931640625,
+    weeklyChange: -1.828169332691805,
+    ytdChange: 5.178903519924701
   },
   {
     variable: "VIX Index",
-    latestLevel: 16.6299991607666,
-    weeklyChange: -2.1764755249023438,
-    ytdChange: 16.050239004228246
+    latestLevel: 17.139999389648438,
+    weeklyChange: 11.082301041167579,
+    ytdChange: 19.609207822072722
   },
   {
     variable: "U.S. 10-Year Treasury Yield",
-    latestLevel: 5.02,
-    weeklyChange: 0.8032128514056053,
-    ytdChange: 20.095693779904302
+    latestLevel: 5.04,
+    weeklyChange: 0.1,
+    ytdChange: 20.574162679425847
   },
   {
     variable: "3-Month SOFR Rate",
-    latestLevel: 4.17,
-    weeklyChange: -0.23923444976076047,
-    ytdChange: 7.75193798449612
+    latestLevel: 4.21,
+    weeklyChange: -0.23696682464454472,
+    ytdChange: 8.785529715762271
   },
   {
     variable: "Gold (USD/oz)",
-    latestLevel: 3591.10009765625,
-    weeklyChange: -1.2321517613458348,
-    ytdChange: -18.129169059110943
+    latestLevel: 3539.800048828125,
+    weeklyChange: -1.7568218232210788,
+    ytdChange: -19.298720870715393
   },
   {
     variable: "Crude Oil (WTI)",
-    latestLevel: 81.54000091552734,
-    weeklyChange: -0.4881639174528214,
-    ytdChange: 40.707506198471556
+    latestLevel: 76.62999725341797,
+    weeklyChange: -4.080613545045134,
+    ytdChange: 32.23467859283423
   },
   {
     variable: "USD/JPY",
-    latestLevel: 161.8979949951172,
-    weeklyChange: 0.12802242534643957,
-    ytdChange: 3.506742283098822
+    latestLevel: 162.3300018310547,
+    weeklyChange: 0.26126366151568925,
+    ytdChange: 3.7829385400893325
   },
   {
     variable: "EUR/USD",
-    latestLevel: 1.0678056478500366,
-    weeklyChange: -0.02349459367634919,
-    ytdChange: -9.101976661457796
+    latestLevel: 1.0604453086853027,
+    weeklyChange: -0.8780583034457445,
+    ytdChange: -9.72853289153828
   },
   {
     variable: "BBB U.S. Corporate OAS",
-    latestLevel: 122,
+    latestLevel: 121,
     weeklyChange: -2,
-    ytdChange: 20.79207920792079
+    ytdChange: 19.8019801980198
   },
   {
     variable: "U.S. High Yield OAS",
-    latestLevel: 358,
-    weeklyChange: -1.9178082191780779,
-    ytdChange: 27.402135231316727
+    latestLevel: 351,
+    weeklyChange: -0.5665722379603405,
+    ytdChange: 24.91103202846974
   },
   {
     variable: "Bitcoin (USD)",
-    latestLevel: 46772.48046875,
-    weeklyChange: 3.9750743010628877,
-    ytdChange: -46.55112921642727
+    latestLevel: 48371.37109375,
+    weeklyChange: -1.2124165779022147,
+    ytdChange: -44.72400998827797
   }
 ],
   interpretation: `**This Week's Theme: "Stocks Slip, Investors Stay Cautious"**
 
-The stock market pulled back this week—the S&P 500 (a basket of 500 large U.S. companies) fell -0.31%, and tech stocks (Nasdaq) lost -0.83%. 
+The stock market pulled back this week—the S&P 500 (a basket of 500 large U.S. companies) fell -1.43%, and tech stocks (Nasdaq) lost -1.83%. 
 
 **What's driving the moves?**
 
-• The VIX (often called the "fear index"—measures how volatile investors expect the market to be) is at 16.63
-• Oil -0.49% this week
-• Bitcoin gained +3.98%
+• The VIX (often called the "fear index"—measures how volatile investors expect the market to be) is at 17.14
+• Oil -4.08% this week
+• Bitcoin fell -1.21%
 
 **The bottom line:** Markets reflect the current mood—cautious and defensive.`,
   usNarrative: `**1. What Happened This Week: "Tech Slumps, Crypto Crashes, Defensive Posture Continues"**
 
 In simple terms: U.S. stocks pulled back this week. Here's what moved and why:
 
-• **S&P 500 fell -0.31% to 7,327** → The broad market reflects current economic conditions and Fed policy expectations
-• **Nasdaq dropped -0.83%** → Tech stocks led the decline
-• **Bitcoin gained +3.98%** — down -46.55% year-to-date → When risky assets like Bitcoin rise, risk appetite is higher
-• **Gold fell -1.23%** —  → Investors are watching gold
-• **Oil fell -0.49%** → Energy markets shifted
-• **The "fear index" (VIX) at 16.63** → Still in nervous territory (above 15 = cautious) 
+• **S&P 500 fell -1.43% to 7,313** → The broad market reflects current economic conditions and Fed policy expectations
+• **Nasdaq dropped -1.83%** → Tech stocks led the decline
+• **Bitcoin fell -1.21%** — down -44.72% year-to-date → When risky assets like Bitcoin fall, it signals investors are reducing risk
+• **Gold fell -1.76%** —  → Investors are watching gold
+• **Oil fell -4.08%** → Energy markets shifted
+• **The "fear index" (VIX) at 17.14** → Still in nervous territory (above 15 = cautious) 
 
 **2. What Caused These Moves**
 
@@ -144,9 +144,9 @@ The mood is **"Cautious and defensive"**—the VIX in the nervous zone suggests 
 
 What happened: Conflicts in the Red Sea region (near important shipping routes) continued this week, with attacks on commercial ships disrupting global trade.
 
-Why Americans should care: Oil prices fell -0.49% this week. When oil costs more, gas prices eventually follow. It also adds to inflation worries—the Federal Reserve is watching prices closely to decide when to cut interest rates.
+Why Americans should care: Oil prices fell -4.08% this week. When oil costs more, gas prices eventually follow. It also adds to inflation worries—the Federal Reserve is watching prices closely to decide when to cut interest rates.
 
-Market reaction: Oil prices fell -0.49% this week, investors watching safe havens, and the stock market's "fear gauge" stayed elevated.
+Market reaction: Oil prices fell -4.08% this week, investors watching safe havens, and the stock market's "fear gauge" stayed elevated.
 
 **Europe's Central Bank Keeping Rates High**
 
@@ -165,23 +165,23 @@ Why Americans should care: China is the world's second-largest economy. When the
     {
         category: "Equity & Volatility Data - Yahoo Finance",
         sources: [
-            "VIX Index (^VIX) - https://finance.yahoo.com/quote/^VIX",
-            "S&P 500 Index (^GSPC) - https://finance.yahoo.com/quote/^GSPC",
             "Nasdaq Composite Index (^IXIC) - https://finance.yahoo.com/quote/^IXIC",
+            "S&P 500 Index (^GSPC) - https://finance.yahoo.com/quote/^GSPC",
+            "VIX Index (^VIX) - https://finance.yahoo.com/quote/^VIX",
             "Crude Oil (WTI) (CL=F) - https://finance.yahoo.com/quote/CL=F",
-            "USD/JPY (USDJPY=X) - https://finance.yahoo.com/quote/USDJPY=X",
-            "EUR/USD (EURUSD=X) - https://finance.yahoo.com/quote/EURUSD=X",
             "Gold (USD/oz) (GC=F) - https://finance.yahoo.com/quote/GC=F",
-            "Bitcoin (USD) (BTC-USD) - https://finance.yahoo.com/quote/BTC-USD"
+            "USD/JPY (USDJPY=X) - https://finance.yahoo.com/quote/USDJPY=X",
+            "Bitcoin (USD) (BTC-USD) - https://finance.yahoo.com/quote/BTC-USD",
+            "EUR/USD (EURUSD=X) - https://finance.yahoo.com/quote/EURUSD=X"
         ]
     },
     {
         category: "Interest Rates & Credit Spreads - FRED (Federal Reserve Economic Data)",
         sources: [
-            "U.S. 10-Year Treasury Yield (DGS10) - https://fred.stlouisfed.org/series/DGS10",
-            "3-Month SOFR Rate (SOFR) - https://fred.stlouisfed.org/series/SOFR",
             "BBB U.S. Corporate OAS (BAMLC0A4CBBB) - https://fred.stlouisfed.org/series/BAMLC0A4CBBB",
-            "U.S. High Yield OAS (BAMLH0A0HYM2) - https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+            "3-Month SOFR Rate (SOFR) - https://fred.stlouisfed.org/series/SOFR",
+            "U.S. High Yield OAS (BAMLH0A0HYM2) - https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+            "U.S. 10-Year Treasury Yield (DGS10) - https://fred.stlouisfed.org/series/DGS10"
         ]
     },
     {
